@@ -1,0 +1,588 @@
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu1aB.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v49/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Базовые стили */
+body {
+  font-family: "Open Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  margin: 0;
+  color: #272A33;
+  padding-bottom: 50px;
+}
+
+header {
+  height: 80px;
+  width: 100%;
+  text-transform: uppercase;
+  font-size: 16px;
+  align-items: center;
+  position: relative;
+}
+
+section {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.logo {
+  width: 210px;
+  height: 80px;
+}
+
+header ul {
+  display: flex;
+  gap: 80px;
+  margin: 0;
+  padding: 0;
+}
+
+header ul li {
+  list-style: none;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+header ul li:hover {
+  color: #555;
+}
+
+h1 {
+  font-family: 'Roboto';
+  text-transform: uppercase;
+  line-height: 135%;
+  margin: 0 0 30px 0;
+}
+
+main {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 80px 20px 0;
+  box-sizing: border-box;
+}
+
+.equipment {
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 80px;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  width: 100%;
+}
+
+.card {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  border: 1px #E0E6ED solid;
+  border-radius: 10px;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+
+.inf {
+  height: 220px;
+  width: 485px;
+}
+
+nav {
+  width: 425px;
+  margin: auto;
+}
+
+.tick {
+  display: flex;
+  gap: 10px;
+  font-size: 16px;
+  align-items: center;
+}
+
+.tick_dif {
+  display: flex;
+  gap: 10px;
+  font-size: 16px;
+  padding-top: 30px;
+  align-items: center;
+}
+
+button {
+  width: 159px;
+  height: 46px;
+  background-color: #272A33;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #FFFFFF;
+  font-family: "Open Sans";
+  line-height: 145%;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #3a3d47;
+}
+
+.catalog {
+  width: 223px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+.about {
+  width: 100%;
+  max-width: 1440px;
+}
+
+.content {
+  display: flex;
+  gap: 30px;
+}
+
+.pics {
+  width: 100%;
+  max-width: 705px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.widepic {
+  width: 100%;
+}
+
+.widepic img {
+  width: 100%;
+  height: auto;
+}
+
+.pics img:not(.widepic img) {
+  width: calc(50% - 15px);
+  height: auto;
+}
+
+.infor {
+  width: 100%;
+  max-width: 705px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+span {
+  font-family: 'Open Sans';
+  font-weight: bold;
+  line-height: 150%;
+  font-size: 15px;
+}
+
+.infor ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 0;
+  margin: 0;
+}
+
+.infor ul li {
+  list-style: none;
+  background-image: url(otick.svg);
+  background-repeat: no-repeat;
+  background-position: left center;
+  line-height: 150%;
+  padding-left: 40px;
+  background-size: 24px;
+  margin: 0;
+}
+
+/* Бургер-меню */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 10px;
+  border: 1px #272A33 solid;
+  border-radius: 10px;
+}
+
+.burger-menu span {
+  width: 23px;
+  height: 2px;
+  background-color: #272A33;
+  margin: 3px 0;
+  transition: 0.3s;
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.mobile-menu.active {
+  display: block;
+}
+
+.mobile-menu ul {
+  flex-direction: column;
+  gap: 0;
+  padding: 20px;
+}
+
+.mobile-menu ul li {
+  padding: 15px 0;
+  border-bottom: 1px solid #E0E6ED;
+}
+
+.mobile-menu ul li:last-child {
+  border-bottom: none;
+}
+
+/* Медиа-запросы */
+
+/* 1440px */
+@media (max-width: 1440px) {
+  section {
+    max-width: 1200px;
+    padding: 0 40px;
+  }
+
+  main {
+    max-width: 1200px;
+    padding: 60px 40px 0;
+  }
+
+  .items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    height: auto;
+    min-height: 200px;
+  }
+
+  .inf {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .pics {
+    height: 315.76px;
+  }
+
+  nav {
+    width: 100%;
+  }
+}
+
+/* 1160px - включаем бургер-меню */
+@media (max-width: 1160px) {
+  .burger-menu {
+    display: flex;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  section {
+    max-width: 768px;
+    ;
+    padding: 0 30px;
+    gap: 0;
+  }
+
+  header ul {
+    gap: 40px;
+  }
+
+  main {
+    width: 768px;
+  }
+
+  .items {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+
+  .pics,
+  .infor {
+    max-width: 100%;
+  }
+
+  .infor {
+    padding-top: 70px;
+  }
+}
+
+/* 768px */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  header {
+    height: 70px;
+  }
+
+  section {
+    max-width: 576px;
+    padding: 0 20px;
+  }
+
+  main {
+    max-width: 576px;
+    padding: 40px 20px 0;
+  }
+
+  .logo {
+    width: 180px;
+    height: 70px;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .img {
+    width: 100%;
+    text-align: center;
+  }
+
+  .img img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+  }
+
+  .inf {
+    padding: 15px;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  button {
+    width: 140px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .tick_dif {
+    padding-top: 15px;
+  }
+
+  .equipment {
+    margin-bottom: 60px;
+  }
+
+  .infor {
+    padding-top: 100px;
+  }
+}
+
+/* 576px */
+@media (max-width: 576px) {
+
+  .card:nth-last-child(-n+2) {
+    display: none;
+  }
+
+  section {
+    max-width: 360px;
+    padding: 0 15px;
+  }
+
+  main {
+    max-width: 360px;
+    padding: 30px 15px 0;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .card {
+    flex-direction: column;
+    width: 170px;
+    font-size: 16px;
+    padding-bottom: 10px;
+  }
+
+  .items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .inf{
+    width: 170px;
+    height: 203px;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav{
+    width: 150px;
+  }
+
+  .tick,
+  .tick_dif {
+    font-size: 14px;
+  }
+
+  button {
+    width: 150px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .catalog {
+    width: 200px;
+  }
+
+  .content{
+    height: 799.19px;
+  }
+
+  .pics {
+    width: 360px;
+    height: 201.19px;
+    gap: 20px;
+  }
+
+  .widepic{
+    width: 360px;
+    height: 103.15px;
+  }
+
+  .infor{
+    height: 512px;
+    padding: 0;
+  }
+
+  .content button{
+    width: 159px;
+    height: 46px;
+  }
+}
+
+/* 390px */
+@media (max-width: 390px) {
+body{
+  margin: auto;
+}
+
+  section {
+    padding: 0 10px;
+  }
+
+  main{
+    margin: auto;
+  }
+
+  .logo {
+    width: 150px;
+    height: 60px;
+  }
+
+  h1 {
+    font-size: 18px;
+  }
+
+  .card {
+    font-size: 14px;
+  }
+
+  nav p {
+    margin: 10px 0;
+  }
+
+  .tick,
+  .tick_dif {
+    font-size: 13px;
+  }
+
+  button {
+    width: 110px;
+    height: 34px;
+    font-size: 13px;
+  }
+
+  .infor ul li {
+    background-size: 20px;
+    padding-left: 30px;
+    font-size: 14px;
+  }
+
+  span {
+    font-size: 14px;
+  }
+}
+
+/* Анимация для бургер-меню */
+.burger-menu.active span:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.burger-menu.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
